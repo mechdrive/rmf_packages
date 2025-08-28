@@ -1,0 +1,9 @@
+<library path="rmf_robot_monitor_panel">
+  <class name="rmf_robot_monitor_panel/RobotMonitorPanel"
+         type="rmf_robot_monitor_panel::RobotMonitorPanel"
+         base_class_type="rviz_common::Panel">
+    <description>
+      A panel for monitoring RMF robots, tasks, and throughput metrics in real-time.
+    </description>
+  </class>
+</library> 
